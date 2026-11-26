@@ -1,0 +1,2 @@
+# The sitemap module prerenders /sitemap.xml as a meta-refresh HTML stub; crawlers get a real redirect instead.
+/sitemap.xml /sitemap_index.xml 301

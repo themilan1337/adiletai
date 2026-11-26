@@ -29,3 +29,7 @@ logs
 # Trial / personal-use font files: never commit or deploy
 /ABC Arizona Font Superfamily/
 /sohne-font-family/
+
+# cloudflare (wrangler state)
+.wrangler
+.dev.vars*

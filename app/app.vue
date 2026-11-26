@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Analytics } from '@vercel/analytics/nuxt'
 
 const { t, locale } = useI18n()
 const site = useSiteConfig()
@@ -53,6 +52,5 @@ useSchemaOrg([
       <NuxtPage />
     </main>
     <SiteFooter />
-    <Analytics />
   </div>
 </template>

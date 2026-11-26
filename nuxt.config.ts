@@ -65,6 +65,9 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    // Cloudflare Workers (wrangler.jsonc): prerendered pages are served as static assets,
+    // the Worker only runs server/middleware and anything not prerendered.
+    preset: 'cloudflare_module',
     prerender: {
       crawlLinks: true,
       routes: ['/', '/ru', '/kk'],

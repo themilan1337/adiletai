@@ -1,0 +1,24 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Built by Nuxt's cloudflare_module preset: `pnpm run deploy`.
+	"name": "adiletai",
+	"main": ".output/server/index.mjs",
+	"compatibility_date": "2026-11-20",
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"directory": ".output/public",
+		"binding": "ASSETS",
+		// Pages are prerendered as <route>/index.html but canonical URLs have no
+		// trailing slash (site.trailingSlash: false): serve /contact, redirect /contact/.
+		"html_handling": "drop-trailing-slash"
+	},
+	"observability": {
+		"enabled": true
+	},
+	"upload_source_maps": true,
+	// www is canonical (site.url in nuxt.config.ts); the apex redirects to it with a zone rule.
+	"routes": [
+		{ "pattern": "www.adiletai.com", "custom_domain": true },
+		{ "pattern": "adiletai.com", "custom_domain": true }
+	]
+}
