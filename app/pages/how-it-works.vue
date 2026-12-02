@@ -5,7 +5,7 @@
 const { t, tm, rt } = useI18n()
 const localePath = useLocalePath()
 
-// ponytail: Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
+// Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
 const list = <T,>(key: string) => Object.values(tm(key) as Record<string, T>)
 
 type Item = { title: string, body: string }

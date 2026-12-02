@@ -41,7 +41,7 @@ const link = 'font-medium text-accent-600 underline decoration-accent-600/30 und
 
 <template>
   <div class="wrap-break-word">
-    <!-- ponytail: inherited overflow-wrap guard; one long Kazakh word in a display heading must not push past its column -->
+    <!-- inherited overflow-wrap guard; one long Kazakh word in a display heading must not push past its column -->
     <PageHero
       :title="t('security.hero.title')"
       :lead="t('security.hero.lead')"

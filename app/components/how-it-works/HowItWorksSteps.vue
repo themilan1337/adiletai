@@ -5,7 +5,7 @@
 const { t, tm, rt, locale } = useI18n()
 const localePath = useLocalePath()
 
-// ponytail: Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
+// Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
 const strings = (key: string) => Object.values(tm(key) as Record<string, string>).map(s => rt(s))
 
 const STEPS = ['ask', 'mask', 'retrieve', 'write', 'cite', 'review'] as const

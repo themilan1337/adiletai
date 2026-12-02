@@ -222,7 +222,7 @@ useSchemaOrg([
             tile-class="h-[36rem] md:h-[32rem]"
             shell-class="mx-3 mt-5 sm:mx-8 sm:mt-8 lg:mx-4 xl:mx-8"
           >
-            <!-- ponytail: lg-only zoom keeps the vault's tabs and Upload button inside the 7/12 column at 1024 -->
+            <!-- lg-only zoom keeps the vault's tabs and Upload button inside the 7/12 column at 1024 -->
             <MockVault class="md:[zoom:0.92] lg:[zoom:0.82] xl:[zoom:0.92]" />
           </MockFrame>
         </div>

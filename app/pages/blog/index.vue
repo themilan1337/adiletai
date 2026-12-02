@@ -14,7 +14,7 @@ const posts = computed(() => BLOG_POSTS
 const featured = computed(() => posts.value[0])
 const rest = computed(() => posts.value.slice(1))
 
-// ponytail: same formatter as ArticleHeader (not exported there). Kazakh by hand: browser ICU for kk varies and broke hydration.
+// same formatter as ArticleHeader (not exported there). Kazakh by hand: browser ICU for kk varies and broke hydration.
 const KK_MONTHS = ['қаңтар', 'ақпан', 'наурыз', 'сәуір', 'мамыр', 'маусым', 'шілде', 'тамыз', 'қыркүйек', 'қазан', 'қараша', 'желтоқсан']
 const formatDate = (iso: string) => {
   const [y, m, d] = iso.split('-').map(Number) as [number, number, number]

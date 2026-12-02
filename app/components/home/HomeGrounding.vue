@@ -41,7 +41,7 @@ const steps = computed(() => (tm('home.grounding.steps') as Step[]).map((s, i) =
               </span>
               <span v-else class="inline-flex max-w-full items-start gap-1.5 rounded-xl border border-stone-200 bg-stone-50 px-2.5 py-1 text-[11px] leading-snug font-medium text-stone-600">
                 <Icon :name="step.uiIcon" class="mt-px size-3! shrink-0 text-stone-500" />
-                <!-- ponytail: wraps instead of truncating; at lg the five columns are narrower than the longest product label -->
+                <!-- wraps instead of truncating; at lg the five columns are narrower than the longest product label -->
                 <span class="min-w-0">{{ step.ui }}</span>
               </span>
             </div>

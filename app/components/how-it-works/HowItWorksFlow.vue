@@ -23,7 +23,7 @@ const BOX = ['lg:col-[1/3]', 'lg:col-[3/5]', 'lg:col-[5/7]']
 const ARROW: Record<string, string> = { '0-1': 'lg:col-[2/4]', '1-2': 'lg:col-[4/6]', '0-2': 'lg:col-[2/6]' }
 
 type Row = { title: string, body: string, route: string }
-// ponytail: Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
+// Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
 const rows = computed(() => Object.values(tm('howItWorks.overview.rows') as Record<string, Row>).map((r, i) => {
   const { path, icon } = PATHS[i]!
   const idx = path.map(l => LANES.indexOf(l))

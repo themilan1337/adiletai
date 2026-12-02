@@ -11,7 +11,7 @@ const STEP_UI = [
   { icon: 'hugeicons:document-validation', ui: 'Экспорт меморандума', uiIcon: 'hugeicons:download-04' },
 ]
 type Step = { title: string, body: string }
-// ponytail: Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
+// Object.values accepts both an array and the index-keyed object tm() can return after a locale hot reload.
 const steps = computed(() => Object.values(tm('howItWorks.court.steps') as Record<string, Step>).map((s, i) => ({ title: rt(s.title), body: rt(s.body), ...STEP_UI[i]! })))
 </script>
 
